@@ -1,4 +1,5 @@
 # actuarial-toolkit
+[![Open In Colab](https://google.com)](https://google.com)
 
 Herramientas actuariales reutilizables en Python, desarrolladas como portafolio
 profesional. En construcción activa.
