@@ -1,5 +1,5 @@
 # actuarial-toolkit
-[![Open In Colab](https://google.com)](https://colab.research.google.com/drive/1JIfXnWgt3EwfKyAm-PFFSs67mj8BCo-M)
+[![Open In Colab](https://google.com/drive/1JIfXnWgt3EwfKyAm-PFFSs67mj8BCo-M)](https://colab.research.google.com/assets/colab-badge.svg)
 
 
 Herramientas actuariales reutilizables en Python, desarrolladas como portafolio
